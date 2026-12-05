@@ -1,0 +1,14 @@
+{
+  "architecture": "yolov8s.pt",
+  "image size": "640",
+  "train/val/test images": "3938/1125/563",
+  "epochs run": "60",
+  "training minutes": "71.2",
+  "test precision": "0.6568",
+  "test recall": "0.6118",
+  "test mAP@0.5": "0.6554",
+  "test mAP@0.5:0.95": "0.4885",
+  "best class": "articulated_truck (0.952)",
+  "weakest class": "non-motorized_vehicle (0.027)",
+  "inference ms/image": "18.2"
+}
