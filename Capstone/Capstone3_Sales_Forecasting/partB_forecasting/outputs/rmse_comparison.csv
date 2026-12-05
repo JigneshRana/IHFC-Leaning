@@ -1,0 +1,9 @@
+,RMSE,MAE,RMSE_%_of_avg_daily
+Random Forest + trend,52.49,42.07,7.84
+Random Forest (tuned),60.16,47.76,8.99
+Random Forest,60.24,47.81,9.0
+Seasonal naive (reference),69.31,51.88,10.35
+XGBoost,74.88,60.72,11.18
+XGBoost (tuned),74.88,60.72,11.18
+Linear Regression (one-hot),152.34,100.23,22.75
+Linear Regression,230.76,185.51,34.47

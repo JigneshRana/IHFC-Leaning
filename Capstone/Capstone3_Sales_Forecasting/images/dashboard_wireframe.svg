@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 980" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="980" fill="#f6f7f9"/>
+  <!-- header -->
+  <text x="30" y="45" font-size="24" font-weight="700" fill="#1f2937">Fresh Analytics: Restaurant Sales and Next-Year Forecast</text>
+  <text x="1170" y="35" font-size="13" fill="#6b7280" text-anchor="end">Data: 2019-01-01 → 2021-12-31</text>
+  <text x="1170" y="53" font-size="13" fill="#6b7280" text-anchor="end">Test period: Jul–Dec 2021 (6 months)</text>
+  <!-- filter bar -->
+  <g font-size="13" fill="#374151">
+    <rect x="30" y="70" width="270" height="34" rx="6" fill="#fff" stroke="#d1d5db"/><text x="45" y="92">Restaurant ▾ (all)</text>
+    <rect x="315" y="70" width="200" height="34" rx="6" fill="#fff" stroke="#d1d5db"/><text x="330" y="92">Year ▾ (multi)</text>
+    <rect x="530" y="70" width="230" height="34" rx="6" fill="#fff" stroke="#d1d5db"/><text x="545" y="92">Month range ◂──▸</text>
+    <rect x="775" y="70" width="395" height="34" rx="6" fill="#fff" stroke="#d1d5db"/><text x="790" y="92">🔍 Item search</text>
+  </g>
+  <!-- Row 1 cards -->
+  <text x="30" y="135" font-size="12" fill="#9ca3af" font-weight="600">ROW 1 · HEADLINE CARDS</text>
+  <g font-size="13">
+    <g transform="translate(30,145)"><rect width="218" height="95" rx="8" fill="#fff" stroke="#e5e7eb"/><text x="14" y="26" fill="#6b7280">Total items sold</text><text x="14" y="60" font-size="26" font-weight="700" fill="#1f2937">###</text><text x="14" y="82" fill="#16a34a" font-size="12">▲ x% vs previous year</text></g>
+    <g transform="translate(258,145)"><rect width="218" height="95" rx="8" fill="#fff" stroke="#e5e7eb"/><text x="14" y="26" fill="#6b7280">Total sales amount</text><text x="14" y="60" font-size="26" font-weight="700" fill="#1f2937">$###</text><text x="14" y="82" fill="#16a34a" font-size="12">▲ x% vs previous year</text></g>
+    <g transform="translate(486,145)"><rect width="218" height="95" rx="8" fill="#fff" stroke="#e5e7eb"/><text x="14" y="26" fill="#6b7280">Average sales per day</text><text x="14" y="60" font-size="26" font-weight="700" fill="#1f2937">###</text><text x="14" y="82" fill="#6b7280" font-size="12">Best weekday: ____</text></g>
+    <g transform="translate(714,145)"><rect width="218" height="95" rx="8" fill="#fff" stroke="#e5e7eb"/><text x="14" y="26" fill="#6b7280">Top restaurant</text><text x="14" y="60" font-size="22" font-weight="700" fill="#1f2937">______</text><text x="14" y="82" fill="#6b7280" font-size="12">x% of total sales</text></g>
+    <g transform="translate(942,145)"><rect width="228" height="95" rx="8" fill="#fff7ed" stroke="#fdba74"/><text x="14" y="26" fill="#9a3412">Forecast next 12 months</text><text x="14" y="60" font-size="26" font-weight="700" fill="#9a3412">###</text><text x="14" y="82" fill="#9a3412" font-size="12">x% vs last 12 months</text></g>
+  </g>
+  <!-- Row 2 -->
+  <text x="30" y="270" font-size="12" fill="#9ca3af" font-weight="600">ROW 2 · THE FUTURE AND THE MODELS</text>
+  <g transform="translate(30,280)">
+    <rect width="760" height="230" rx="8" fill="#fff" stroke="#e5e7eb"/>
+    <text x="16" y="26" font-size="15" font-weight="600" fill="#1f2937">Sales history and forecast (items/day)</text>
+    <rect x="390" y="45" width="130" height="160" fill="#e5e7eb" opacity="0.6"/>
+    <text x="455" y="62" font-size="11" fill="#6b7280" text-anchor="middle">test period</text>
+    <polyline fill="none" stroke="#2563eb" stroke-width="2" points="30,170 60,150 90,165 120,140 150,155 180,130 210,148 240,125 270,140 300,118 330,135 360,112 390,128 420,108 450,124 480,104 520,118"/>
+    <path d="M520,100 L560,90 L600,104 L640,86 L680,100 L720,82 L720,128 L680,144 L640,130 L600,148 L560,134 L520,138 Z" fill="#fb923c" opacity="0.18"/>
+    <polyline fill="none" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4" points="520,118 560,112 600,126 640,108 680,122 720,105"/>
+    <line x1="520" y1="45" x2="520" y2="205" stroke="#9ca3af" stroke-dasharray="3 3"/>
+    <text x="30" y="222" font-size="11" fill="#2563eb">━ history</text><text x="110" y="222" font-size="11" fill="#ea580c">┅ forecast (band = uncertainty)</text>
+  </g>
+  <g transform="translate(800,280)">
+    <rect width="370" height="230" rx="8" fill="#fff" stroke="#e5e7eb"/>
+    <text x="16" y="26" font-size="15" font-weight="600" fill="#1f2937">Model comparison (RMSE, lower = better)</text>
+    <text x="16" y="72" font-size="12" fill="#374151">Linear regression</text><rect x="140" y="60" width="200" height="18" fill="#cbd5e1"/>
+    <text x="16" y="112" font-size="12" fill="#374151">Random forest</text><rect x="140" y="100" width="140" height="18" fill="#cbd5e1"/>
+    <text x="16" y="152" font-size="12" font-weight="700" fill="#1f2937">XGBoost</text><rect x="140" y="140" width="110" height="18" fill="#ea580c"/><text x="258" y="154" font-size="11" fill="#ea580c" font-weight="700">Selected</text>
+    <text x="16" y="200" font-size="11" fill="#6b7280">(illustrative: show your real RMSE values)</text>
+    <text x="16" y="216" font-size="11" fill="#6b7280">Note: row 2 ignores the restaurant filter (total forecast)</text>
+  </g>
+  <!-- Row 3 -->
+  <text x="30" y="540" font-size="12" fill="#9ca3af" font-weight="600">ROW 3 · WHEN SALES HAPPEN</text>
+  <g font-size="14" font-weight="600" fill="#1f2937">
+    <g transform="translate(30,550)"><rect width="370" height="150" rx="8" fill="#fff" stroke="#e5e7eb"/><text x="16" y="24">Sales by day of week</text>
+      <g fill="#93c5fd"><rect x="30" y="90" width="30" height="45"/><rect x="75" y="95" width="30" height="40"/><rect x="120" y="92" width="30" height="43"/><rect x="165" y="85" width="30" height="50"/><rect x="210" y="70" width="30" height="65"/><rect x="300" y="65" width="30" height="70"/></g><rect x="255" y="50" width="30" height="85" fill="#2563eb"/>
+      <g font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle"><text x="45" y="148">Mon</text><text x="90" y="148">Tue</text><text x="135" y="148">Wed</text><text x="180" y="148">Thu</text><text x="225" y="148">Fri</text><text x="270" y="148">Sat</text><text x="315" y="148">Sun</text></g></g>
+    <g transform="translate(415,550)"><rect width="370" height="150" rx="8" fill="#fff" stroke="#e5e7eb"/><text x="16" y="24">Sales by month (peak / low labelled)</text>
+      <polyline fill="none" stroke="#2563eb" stroke-width="2" points="25,110 55,115 85,100 115,90 145,80 175,60 205,55 235,62 265,85 295,95 325,105 350,100"/><text x="200" y="48" font-size="10" font-weight="400" fill="#2563eb">peak</text><text x="45" y="130" font-size="10" font-weight="400" fill="#6b7280">low</text></g>
+    <g transform="translate(800,550)"><rect width="370" height="150" rx="8" fill="#fff" stroke="#e5e7eb"/><text x="16" y="24">Sales by quarter (avg over years)</text>
+      <g fill="#93c5fd"><rect x="50" y="85" width="50" height="50"/><rect x="130" y="70" width="50" height="65"/><rect x="290" y="80" width="50" height="55"/></g><rect x="210" y="55" width="50" height="80" fill="#2563eb"/>
+      <g font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle"><text x="75" y="148">Q1</text><text x="155" y="148">Q2</text><text x="235" y="148">Q3</text><text x="315" y="148">Q4</text></g></g>
+  </g>
+  <!-- Row 4 -->
+  <text x="30" y="730" font-size="12" fill="#9ca3af" font-weight="600">ROW 4 · WHERE AND WHAT</text>
+  <g font-size="14" font-weight="600" fill="#1f2937">
+    <g transform="translate(30,740)"><rect width="370" height="150" rx="8" fill="#fff" stroke="#e5e7eb"/><text x="16" y="24">Restaurant comparison</text>
+      <g font-size="10" font-weight="400" fill="#374151"><text x="16" y="52">Store A</text><rect x="80" y="42" width="190" height="12" fill="#2563eb"/><text x="278" y="52">#1 items · #2 $/day</text>
+      <text x="16" y="74">Store B</text><rect x="80" y="64" width="150" height="12" fill="#93c5fd"/><text x="238" y="74">#2 · #1</text>
+      <text x="16" y="96">Store C</text><rect x="80" y="86" width="110" height="12" fill="#93c5fd"/><text x="198" y="96">#3 · #3</text>
+      <text x="16" y="118">…</text></g></g>
+    <g transform="translate(415,740)"><rect width="370" height="150" rx="8" fill="#fff" stroke="#e5e7eb"/><text x="16" y="24">Top 10 items (label = top store)</text>
+      <g fill="#93c5fd"><rect x="20" y="40" width="250" height="10"/><rect x="20" y="56" width="220" height="10"/><rect x="20" y="72" width="200" height="10"/><rect x="20" y="88" width="170" height="10"/><rect x="20" y="104" width="150" height="10"/><rect x="20" y="120" width="130" height="10"/></g></g>
+    <g transform="translate(800,740)"><rect width="370" height="150" rx="8" fill="#fff" stroke="#e5e7eb"/><text x="16" y="24">Most expensive item per restaurant</text>
+      <g font-size="11" font-weight="400" fill="#374151"><text x="16" y="50" font-weight="700">Restaurant   Item            Price   kcal</text><line x1="16" y1="56" x2="354" y2="56" stroke="#e5e7eb"/><text x="16" y="74">______       ______          __      __</text><text x="16" y="94">______       ______          __      __</text><text x="16" y="114">…</text></g></g>
+  </g>
+  <!-- Row 5 -->
+  <text x="30" y="918" font-size="12" fill="#9ca3af" font-weight="600">ROW 5 · TAKEAWAYS</text>
+  <rect x="30" y="926" width="1140" height="30" rx="6" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="45" y="946" font-size="12" fill="#3730a3">① Strongest day + its lead (number)   ② Volume leader, and does it also lead in money?   ③ Next-year forecast change + model behind it</text>
+  <text x="30" y="975" font-size="10" fill="#9ca3af">Footer: source = 3 CSV files · method = 3 models, 6-month hold-out, RMSE · limit = forecast is total sales across all restaurants</text>
+</svg>

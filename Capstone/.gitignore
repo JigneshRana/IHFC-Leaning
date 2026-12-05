@@ -1,0 +1,13 @@
+# Raw course data, archives and problem-statement PDFs stay local
+Datasets/
+*.zip
+*.pdf
+# Generated data and models (large / reproducible)
+**/data/
+**/models/
+**/vehicle_detection/
+*.pt
+*.keras
+*.h5
+# Small result tables are useful on GitHub (root .gitignore ignores *.csv)
+!**/outputs/*.csv

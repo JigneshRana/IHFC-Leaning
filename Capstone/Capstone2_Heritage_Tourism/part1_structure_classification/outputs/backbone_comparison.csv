@@ -1,0 +1,4 @@
+backbone,total params (M),trainable params (M),base trainable weights,sec/epoch,best val acc
+MobileNetV2,2.62,0.36,0,19.5,0.9321
+ResNet50,24.15,0.56,0,22.5,0.9521
+VGG16,14.88,0.17,0,29.3,0.9301

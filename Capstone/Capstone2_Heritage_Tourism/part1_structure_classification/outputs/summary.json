@@ -1,0 +1,9 @@
+{
+  "backbone": "ResNet50",
+  "image size": "224x224",
+  "train / val / test images": "8188 / 2047 / 1473",
+  "test accuracy (no aug)": "0.9294",
+  "test accuracy (aug)": "0.928",
+  "best run": "without augmentation",
+  "most confused pair": "bell_tower \u2194 dome(outer) (11 errors)"
+}

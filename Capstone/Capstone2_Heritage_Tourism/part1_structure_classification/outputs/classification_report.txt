@@ -1,0 +1,16 @@
+                 precision    recall  f1-score   support
+
+          altar      0.943     0.943     0.943       140
+           apse      0.816     0.702     0.755        57
+     bell_tower      0.867     0.924     0.895       170
+         column      0.913     0.948     0.930       210
+    dome(inner)      0.920     0.942     0.931        86
+    dome(outer)      0.939     0.917     0.928       168
+flying_buttress      0.864     0.897     0.881        78
+       gargoyle      0.970     0.954     0.962       238
+  stained_glass      0.994     0.981     0.988       162
+          vault      0.949     0.915     0.932       164
+
+       accuracy                          0.929      1473
+      macro avg      0.918     0.912     0.914      1473
+   weighted avg      0.930     0.929     0.929      1473
