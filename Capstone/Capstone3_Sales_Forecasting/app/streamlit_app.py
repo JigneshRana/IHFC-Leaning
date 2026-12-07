@@ -125,13 +125,17 @@ with tab_fc:
     st.caption("Plain trees cannot extrapolate growth, so they forecast 2022 flat. The chosen model fits a "
                "log-linear trend and lets a Random Forest model the weekly/seasonal shape around it.")
     hist = sales.groupby("date").item_count.sum().asfreq("D", fill_value=0)
+    # 7-day averages; the forecast's average continues from the last 6 days of history (no edge spike)
+    tail = hist.iloc[-6:]
+    smooth = lambda s: pd.concat([tail, s.set_axis(fc.date)]).rolling(7).mean().iloc[6:]
+    width = (fc.upper_95 - fc.lower_95).mean() / 2
+    fc_s = smooth(fc.forecast_items)
     fig = go.Figure()
     fig.add_trace(go.Scatter(x=hist.index, y=hist.rolling(7).mean(), name="actual (7-day avg)", line=dict(width=1.5)))
-    fig.add_trace(go.Scatter(x=fc.date, y=fc.upper_95, line=dict(width=0), showlegend=False, hoverinfo="skip"))
-    fig.add_trace(go.Scatter(x=fc.date, y=fc.lower_95, fill="tonexty", line=dict(width=0), name="95% interval",
-                             fillcolor="rgba(255,127,14,0.2)"))
-    fig.add_trace(go.Scatter(x=fc.date, y=fc.forecast_items.rolling(7, min_periods=1).mean(),
-                             name="2022 forecast (7-day avg)", line=dict(color="#ff7f0e", width=2)))
+    fig.add_trace(go.Scatter(x=fc_s.index, y=fc_s + width, line=dict(width=0), showlegend=False, hoverinfo="skip"))
+    fig.add_trace(go.Scatter(x=fc_s.index, y=fc_s - width, fill="tonexty", line=dict(width=0),
+                             name="± daily 95% interval", fillcolor="rgba(255,127,14,0.2)"))
+    fig.add_trace(go.Scatter(x=fc_s.index, y=fc_s, name="2022 forecast (7-day avg)", line=dict(color="#ff7f0e", width=2)))
     fig.update_layout(title="Daily items sold (all restaurants): history and 2022 forecast", height=450)
     st.plotly_chart(fig, width="stretch")
     last = hist[hist.index.year == 2021].sum()
