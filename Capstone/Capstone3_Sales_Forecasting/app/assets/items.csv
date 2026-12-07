@@ -1,0 +1,101 @@
+item_id,item_name,price,kcal,store_id,store_name
+1,Chocolate Cake,6.71,554,4,Fou Cher
+2,Breaded Fish with Vegetables Meal,15.09,772,4,Fou Cher
+3,Sweet Fruity Cake,29.22,931,1,Bob's Diner
+4,Amazing Steak Dinner with Rolls,26.42,763,1,Bob's Diner
+5,Milk Cake,6.07,583,5,Corner Cafe
+6,Fruity Frozen Cocktail,5.61,537,4,Fou Cher
+7,Fruity Milky Cake,8.1,605,4,Fou Cher
+8,Amazing Trout with Vegetables Dinner,24.98,258,6,Surfs Up
+9,Orange Juice,3.91,135,1,Bob's Diner
+10,Mutton with Roles and Vegetables Plate,21.13,820,5,Corner Cafe
+11,Fantastic Sweet Fish Cake,19.48,787,4,Fou Cher
+12,Fantastic Sweet Cola,4.87,478,1,Bob's Diner
+13,Sweet Frozen Soft Drink,4.18,490,1,Bob's Diner
+14,Amazing Cocktail,3.9,472,6,Surfs Up
+15,Original Lamb with Vegetables Meal,18.78,380,5,Corner Cafe
+16,Frozen Milky Smoothy,3.21,284,1,Bob's Diner
+17,Awesome Vegetable with Bread Meal,6.21,581,4,Fou Cher
+18,Mutton Lunch Plate,18.82,566,1,Bob's Diner
+19,Strawberry Smoothy,2.89,145,1,Bob's Diner
+20,Fruity Milky Soft Drink,7.95,645,5,Corner Cafe
+21,Amazing Fish with Vegetables Meal,23.23,269,1,Bob's Diner
+22,Lamb with Bread Dinner,19.05,557,4,Fou Cher
+23,Awesome Sweet Lamb Cake,10.86,671,1,Bob's Diner
+24,Amazing Sweet Fruity Vegetable Cake,7.91,588,1,Bob's Diner
+25,Fantastic Frozen Milky Cake,6.23,587,1,Bob's Diner
+26,Blue Ribbon Lamb with Rolls Lunch,7.55,611,5,Corner Cafe
+27,Steak Meal,26.21,607,6,Surfs Up
+28,Fish with Dread and Vegetables Dinner,15.23,534,4,Fou Cher
+29,Original Crazy Cocktail,2.43,228,2,Beachfront Bar
+30,Fantastic Cake,5.08,525,3,Sweet Shack
+31,Amazing Frozen Milky Cake,5.62,623,1,Bob's Diner
+32,Milky vegi Smoothy,3.86,150,3,Sweet Shack
+33,Original Breaded Pork with Vegetables Dinner,20.8,1023,6,Surfs Up
+34,Sweet Savory Cake,27.47,721,4,Fou Cher
+35,Blue Ribbon Cocktail,4.36,456,6,Surfs Up
+36,Fantastic Fish with Vegetables Entree,21.14,232,5,Corner Cafe
+37,Awesome Milky Cake,7.36,636,1,Bob's Diner
+38,Mutton Dinner,10.8,542,1,Bob's Diner
+39,Awesome Fruity Lamb with Vegetables Dinner,19.03,361,5,Corner Cafe
+40,Fantastic Fruity Salmon with Bread meal,22.67,815,4,Fou Cher
+41,Milky Cake,6.01,624,4,Fou Cher
+42,Fantastic Milky Smoothy,2.91,318,2,Beachfront Bar
+43,Anglefood Cake,7.13,550,5,Corner Cafe
+44,Milky Vegi Smoothy,5.5,374,1,Bob's Diner
+45,Awesome Fish with Vegetables Entree,23.43,227,1,Bob's Diner
+46,Blue Ribbon Milky Cake,6.89,612,3,Sweet Shack
+47,Amazing Vegetable and Bread Dinner,8.01,720,4,Fou Cher
+48,Original Breaded Lamb Dinner,11.82,740,4,Fou Cher
+49,Awesome Smoothy,1.39,78,3,Sweet Shack
+50,Pike Lunch,26.37,653,5,Corner Cafe
+51,Amazing Lamb Dinner,17.55,591,4,Fou Cher
+52,Original Sweet Milky Soft Drink,5.68,535,3,Sweet Shack
+53,Amazing Sweet Breaded Carrot Cake,7.87,836,5,Corner Cafe
+54,Original Vegetable with Bread Meal,6.51,626,5,Corner Cafe
+55,Frozen Milky Cake,6.63,607,5,Corner Cafe
+56,Sea Bass with Vegetables Dinner,28.75,613,1,Bob's Diner
+57,Carrot Cake,3.93,510,4,Fou Cher
+58,Lamb with Vegetables Meal,13.66,485,5,Corner Cafe
+59,Blue Ribbon Beef Entree,23.37,392,1,Bob's Diner
+60,Original Pork Meal,15.69,411,5,Corner Cafe
+61,Awesome Pork with Vegetables Lunch,18.53,848,6,Surfs Up
+62,Sweet Vegi Soft Drink,5.7,538,2,Beachfront Bar
+63,Frozen Chocolate Cake,3.74,519,5,Corner Cafe
+64,Roast Mutton Entree,16.09,293,6,Surfs Up
+65,Lamb with Bread and Vegetables Meal,20.02,724,4,Fou Cher
+66,Cherry Cake,6.31,586,4,Fou Cher
+67,Sweet Lamb Cake,7.0,558,1,Bob's Diner
+68,Blue Ribbon Fruity Milky Cake,8.7,652,1,Bob's Diner
+69,Awesome Hamburger with Fries,26.04,673,5,Corner Cafe
+70,Pork with Bread Lunch,16.28,545,5,Corner Cafe
+71,Frozen Milky Smoothy,3.98,211,5,Corner Cafe
+72,Original Milky Cake,6.53,602,4,Fou Cher
+73,Milky Cake,5.16,596,1,Bob's Diner
+74,Super Sweet Cocktail,4.11,619,4,Fou Cher
+75,Blue Ribbon Milky Smoothy,5.6,459,4,Fou Cher
+76,Amazing pork lunch,17.93,679,1,Bob's Diner
+77,Blue Ribbon Frozen Milky Cake,7.7,636,3,Sweet Shack
+78,Original Gin Cocktail,2.99,279,2,Beachfront Bar
+79,Fruity Frozen Slushy,3.75,137,4,Fou Cher
+80,Blue Ribbon Fruity Vegi Lunch,53.98,881,4,Fou Cher
+81,Fantastic Milky Smoothy,5.11,383,3,Sweet Shack
+82,Martini,5.45,556,4,Fou Cher
+83,Original Fruity Carrot Cake,8.55,600,5,Corner Cafe
+84,BBQ Pork Steak,19.77,855,5,Corner Cafe
+85,Vegetarian Plate with Bread entree,4.02,271,4,Fou Cher
+86,Original Milky Cake,6.5,595,3,Sweet Shack
+87,Milky Cake,7.22,627,5,Corner Cafe
+88,Oysters Rockefeller,16.06,204,6,Surfs Up
+89,Awesome Soft Drink,3.06,248,6,Surfs Up
+90,Sweet Breaded Zucchini Cake,7.71,838,1,Bob's Diner
+91,Halibut with Bread Dinner,15.46,468,5,Corner Cafe
+92,Margarita,3.23,418,4,Fou Cher
+93,Lamb with Bread Entree,12.44,585,5,Corner Cafe
+94,Fruity Milky Smoothy,5.71,331,6,Surfs Up
+95,Blue Ribbon Pork Chop with Rolls Dinner,19.04,958,4,Fou Cher
+96,Blue Ribbon Fish with Bread Lunch,21.93,708,5,Corner Cafe
+97,Original Fruity Cod with Bread and Vegetables Entree,28.65,744,4,Fou Cher
+98,Original Sweet Milky Soft Drink,5.0,579,2,Beachfront Bar
+99,Frozen Tomato Soft Drink,5.32,423,4,Fou Cher
+100,Awesome Vodka Cocktail,2.48,223,2,Beachfront Bar
