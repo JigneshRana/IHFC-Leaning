@@ -1,0 +1,21 @@
+{
+  "class_names": [
+    "altar",
+    "apse",
+    "bell_tower",
+    "column",
+    "dome(inner)",
+    "dome(outer)",
+    "flying_buttress",
+    "gargoyle",
+    "stained_glass",
+    "vault"
+  ],
+  "img_size": [
+    224,
+    224
+  ],
+  "backbone": "ResNet50 (imagenet, frozen, avg pool)",
+  "val_accuracy": 0.9634,
+  "test_accuracy": 0.9124
+}

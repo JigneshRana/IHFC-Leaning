@@ -1,5 +1,9 @@
 # Capstone 1: Autonomous Driving
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ihfc-capstone1-autodriving.streamlit.app)
+
+**Live app:** https://ihfc-capstone1-autodriving.streamlit.app – upload a road photo and see vehicles boxed and labelled by the trained YOLOv8s, plus an interactive Tesla fatal-crash dashboard with year, country and Autopilot filters.
+
 Autonomous vehicles and intelligent transport systems need to detect vehicles in real time for tracking, counting and incident response.
 Part 1 trains a CNN object detector that **classifies and localises** vehicles in road images. Part 2 analyses fatal Tesla crashes to understand **Autopilot usage and its effect on road safety**.
 

@@ -1,5 +1,9 @@
 # Capstone 3: Restaurant Sales Forecasting
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ihfc-capstone3-sales-forecasting.streamlit.app)
+
+**Live app:** https://ihfc-capstone3-sales-forecasting.streamlit.app – filter sales by restaurant and date, see weekday/month/quarter patterns, top items, the model comparison and the 2022 forecast.
+
 Fresh Analytics wants to understand and predict item demand across six restaurants, so it can plan production, purchasing and staff.
 This project merges three tables of 2019–2021 sales, analyses where and when sales happen, and compares three ML models to forecast 2022.
 

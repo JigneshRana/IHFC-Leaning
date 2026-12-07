@@ -1,5 +1,9 @@
 # Capstone 2: Preserving Heritage: Enhancing Tourism with AI
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ihfc-capstone2-heritage.streamlit.app)
+
+**Live app:** https://ihfc-capstone2-heritage.streamlit.app – classify a photo of a historical structure with the ResNet50 model, explore the Indonesian tourism data, and get place recommendations.
+
 A heritage agency wants to (1) automatically recognise the **type of historical structure** in a photo, to catalogue and monitor monuments, and (2) understand tourists and **recommend places** to visit.
 Part 1 is a TensorFlow transfer-learning image classifier. Part 2 is an EDA of Indonesian tourism data plus a collaborative-filtering recommender.
 
