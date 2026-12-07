@@ -11,3 +11,6 @@ Datasets/
 *.h5
 # Small result tables are useful on GitHub (root .gitignore ignores *.csv)
 !**/outputs/*.csv
+# Streamlit apps ship their small model files
+!**/app/assets/*.pt
+!**/app/assets/*.keras
