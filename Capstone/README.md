@@ -2,6 +2,10 @@
 
 Three end-to-end capstones. Each one has executed notebooks, saved charts, a README with results, and a step-by-step guide.
 
+**Repository:** https://github.com/JigneshRana/IHFC-Leaning · clone it with
+`git clone https://github.com/JigneshRana/IHFC-Leaning.git && cd IHFC-Leaning/Capstone`
+(full setup steps in the [main README](../README.md#get-the-code)).
+
 | # | Project | Live app | Part 1 | Part 2 |
 |---|---|---|---|---|
 | 1 | [Autonomous Driving](Capstone1_Autonomous_Driving/README.md) | [Open app](https://ihfc-capstone1-autodriving.streamlit.app) | YOLO vehicle detection (11 classes, boxes + labels) | Tesla fatal-crash and Autopilot analysis |
