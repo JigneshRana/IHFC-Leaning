@@ -47,6 +47,47 @@ This project merges three tables of 2019–2021 sales, analyses where and when s
   - Plain trees cannot extrapolate growth: they forecast 2022 flat, although sales grow 7–9% a year. `TrendRF` (a log-linear trend plus a Random Forest on what's left) fixes this and also has the lowest test RMSE.
 - **Dashboard design:** [wireframe](images/dashboard_wireframe.png), described in [CAPSTONE3_GUIDE.md](CAPSTONE3_GUIDE.md#9-final-dashboard-wireframe).
 
+## Files in this capstone
+
+Back to: [Capstones overview](../README.md) · [Main README](../../README.md)
+
+### Guides and plans
+| Document | What it covers |
+|---|---|
+| [Step-by-step guide](CAPSTONE3_GUIDE.md) | Problem statement, data gotchas, flowcharts, every step with checks, troubleshooting |
+
+**Jump into the guide:** [1. Problem statement](CAPSTONE3_GUIDE.md#1-problem-statement) · [2. Our data: verified facts and gotchas](CAPSTONE3_GUIDE.md#2-our-data-verified-facts-and-gotchas) · [3. Flowcharts](CAPSTONE3_GUIDE.md#3-flowcharts) · [4. Goal, how the guide works, time plan](CAPSTONE3_GUIDE.md#4-goal-how-the-guide-works-time-plan) · [5. Project structure (Stage 0)](CAPSTONE3_GUIDE.md#5-project-structure-stage-0) · [6. Part A: Prep, EDA and business questions](CAPSTONE3_GUIDE.md#6-part-a-prep-eda-and-business-questions) · [7. Part B: Forecasting](CAPSTONE3_GUIDE.md#7-part-b-forecasting) · [8. Finish](CAPSTONE3_GUIDE.md#8-finish) · [9. Final dashboard wireframe](CAPSTONE3_GUIDE.md#9-final-dashboard-wireframe) · [10. Troubleshooting](CAPSTONE3_GUIDE.md#10-troubleshooting) · [11. Final checklist](CAPSTONE3_GUIDE.md#11-final-checklist)
+
+### Notebooks and outputs
+
+**Part A: data prep, EDA & business questions**: [notebook.ipynb](partA_prep_and_eda/notebook.ipynb)
+
+- Charts: [Outlier boxplots](partA_prep_and_eda/outputs/outlier_boxplots.png) · [Overall daily sales](partA_prep_and_eda/outputs/overall_daily_sales.png) · [Priciest item per store](partA_prep_and_eda/outputs/priciest_item_per_store.png) · [Restaurant by month](partA_prep_and_eda/outputs/restaurant_by_month.png) · [Restaurant by weekday](partA_prep_and_eda/outputs/restaurant_by_weekday.png) · [Restaurant by year](partA_prep_and_eda/outputs/restaurant_by_year.png) · [Restaurant totals](partA_prep_and_eda/outputs/restaurant_totals.png) · [Revenue per day by store](partA_prep_and_eda/outputs/revenue_per_day_by_store.png) · [Sales by month](partA_prep_and_eda/outputs/sales_by_month.png) · [Sales by quarter](partA_prep_and_eda/outputs/sales_by_quarter.png) · [Sales by weekday](partA_prep_and_eda/outputs/sales_by_weekday.png) · [Top 10 items](partA_prep_and_eda/outputs/top10_items.png)
+- [key_findings.csv](partA_prep_and_eda/outputs/key_findings.csv): Answers to the business questions
+
+**Part B: forecasting (LR vs RF vs XGBoost)**: [notebook.ipynb](partB_forecasting/notebook.ipynb)
+
+- Charts: [Actual vs predicted](partB_forecasting/outputs/actual_vs_predicted.png) · [Feature importance](partB_forecasting/outputs/feature_importance.png) · [Forecast next year](partB_forecasting/outputs/forecast_next_year.png) · [RMSE comparison](partB_forecasting/outputs/rmse_comparison.png) · [Target daily series](partB_forecasting/outputs/target_daily_series.png) · [Train test split](partB_forecasting/outputs/train_test_split.png)
+- [forecast_next_year.csv](partB_forecasting/outputs/forecast_next_year.csv): Daily 2022 forecast with 95% interval
+- [forecast_next_year_revenue.csv](partB_forecasting/outputs/forecast_next_year_revenue.csv): Daily 2022 revenue forecast
+- [rmse_comparison.csv](partB_forecasting/outputs/rmse_comparison.csv): Test RMSE of every model
+
+### Live app
+Sales dashboard + 2022 forecast: **https://ihfc-capstone3-sales-forecasting.streamlit.app**
+
+| File | Purpose |
+|---|---|
+| [app/streamlit_app.py](app/streamlit_app.py) | The Streamlit app |
+| [app/requirements.txt](app/requirements.txt) | Pinned package versions used on Streamlit Cloud |
+| [app/assets/sales_nonzero.csv.gz](app/assets/sales_nonzero.csv.gz) | Compact sales history (non-zero rows) |
+| [app/assets/items.csv](app/assets/items.csv) | Menu items with price, kcal and restaurant |
+| [app/assets/forecast_next_year.csv](app/assets/forecast_next_year.csv) | 2022 daily forecast |
+| [app/assets/forecast_next_year_revenue.csv](app/assets/forecast_next_year_revenue.csv) | 2022 revenue forecast |
+| [app/assets/rmse_comparison.csv](app/assets/rmse_comparison.csv) | Model comparison |
+
+### Images
+[Dashboard wireframe (PNG)](images/dashboard_wireframe.png) · [Dashboard wireframe (SVG)](images/dashboard_wireframe.svg) · [Flowchart A original](images/flowchart_A_original.png) · [Flowchart B original](images/flowchart_B_original.png)
+
 ## Structure
 ```
 Capstone3_Sales_Forecasting/
