@@ -27,4 +27,4 @@ Three end-to-end capstones. Each one has executed notebooks, saved charts, a REA
 
 **Live apps (Streamlit Community Cloud):** each capstone has an interactive app in its `app/` folder (`streamlit_app.py`, `requirements.txt`, small model/data files in `app/assets/`).
 Run one locally with `pip install -r <capstone>/app/requirements.txt` and then `streamlit run <capstone>/app/streamlit_app.py`.
-On the free tier an app sleeps after a few days without visitors; opening the link wakes it up in about a minute.
+On the free tier Streamlit sleeps an app after 12 hours without visitors. The [keep-awake GitHub Action](../.github/workflows/keep-streamlit-awake.yml) visits all three apps every 6 hours so they stay awake; if one is asleep anyway, opening the link wakes it in about a minute.
