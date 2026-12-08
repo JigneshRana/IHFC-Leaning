@@ -1,3 +1,5 @@
-streamlit>=1.50
-pandas>=2.2
-plotly>=5.24
+# Exact versions that are tested and working (Python 3.12).
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.4
+plotly==7.2.0

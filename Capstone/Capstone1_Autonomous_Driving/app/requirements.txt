@@ -1,8 +1,11 @@
+# Exact versions that are tested and working on Streamlit Cloud (Python 3.12). Pinned so rebuilds never pick up a breaking release.
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch
-torchvision
-ultralytics>=8.3
-streamlit>=1.50
-pandas>=2.2
-plotly>=5.24
-pillow
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+ultralytics==8.4.230
+opencv-python==5.1.0.95
+numpy==2.5.4
+streamlit==1.68.0
+pandas==3.1.2
+plotly==7.2.0
+pillow==13.0.0
